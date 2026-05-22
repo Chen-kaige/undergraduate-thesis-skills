@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文正文写作"
+  short_description: "按本科毕业论文规范撰写摘要、绪论、方案、计算、实验、结论等正文。"
+  default_prompt: "请使用该技能撰写或续写本科毕业论文正文，保持工程逻辑、证据和格式一致。"

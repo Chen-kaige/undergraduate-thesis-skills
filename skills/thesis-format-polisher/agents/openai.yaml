@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文格式审校"
+  short_description: "检查并修正字体、段落、公式、图表、目录、参考文献和Word版式。"
+  default_prompt: "请使用该技能按学校模板和格式要求审校本科毕业论文Word文档。"

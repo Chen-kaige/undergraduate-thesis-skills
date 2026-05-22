@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文结构规划"
+  short_description: "把任务书、专业类型和成果要求转为章节大纲、论证路径和交付计划。"
+  default_prompt: "请使用该技能根据任务书规划本科毕业论文结构、章节重点和交付节奏。"

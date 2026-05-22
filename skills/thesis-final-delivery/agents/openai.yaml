@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文最终交付"
+  short_description: "完成终稿核验、PDF导出、材料归档、答辩材料和交付包清单。"
+  default_prompt: "请使用该技能检查本科毕业论文终稿并整理可提交的最终交付包。"
